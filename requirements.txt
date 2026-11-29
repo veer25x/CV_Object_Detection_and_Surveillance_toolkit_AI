@@ -1,0 +1,17 @@
+# --- Core ---
+numpy>=1.24,<3.0
+opencv-python>=4.8,<5.0
+
+# --- Image processing / descriptors ---
+scikit-image>=0.21,<0.26
+matplotlib>=3.7,<4.0
+
+# --- Object detection / tracking ---
+ultralytics>=8.1,<9.0        # pulls in torch, torchvision, etc.
+
+# --- OCR ---
+pytesseract>=0.3.10,<0.4
+Pillow>=10.0,<12.0           # pytesseract dependency
+
+# --- Optional but recommended ---
+tqdm>=4.66,<5.0              # niceties if you add progress bars
