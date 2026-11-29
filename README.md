@@ -340,3 +340,4 @@ Special thanks to the developers and open-source communities behind:
 ---
 
 **Developed as a Computer Vision project exploring image processing, object detection, motion analysis, tracking, and text recognition using Python.**
+
